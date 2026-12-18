@@ -82,10 +82,10 @@ I answered 35 questions covering the following areas:
 
 ## Project Files
 
-- `data/raw/` – Original imported dataset files.
-- `sql/` – Database creation, table definitions, and analytical SQL queries.
-- `insights/` – Business insights and recommendations.
-
+- `data/` – Original imported dataset files.
+- `sql` – Database creation, table definitions, and analytical SQL queries.
+- `insights` – Business insights and recommendations.
+- `results/` – Query output screenshots and results.
 ## Tools Used
 
 - PostgreSQL
